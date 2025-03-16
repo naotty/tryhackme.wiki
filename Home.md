@@ -12,3 +12,6 @@ $ nc -lnvp 1234
 ```bash
 $ find / -name hoge.txt
 ```
+
+# 権限昇格などのTips
+[GTFOBins](https://gtfobins.github.io/)
